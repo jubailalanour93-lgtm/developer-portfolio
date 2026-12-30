@@ -1,22 +1,40 @@
-# Alanour Jubail — Developer Portfolio
+# Hi, I'm Alanour Mandangan Jubail 👋
 
-A responsive personal portfolio built with HTML, CSS, and vanilla JavaScript.
+**Computer Science Graduate | Junior Web Developer | Mobile App Developer**
 
-## Run locally
-Open `index.html` in a browser, or use the VS Code Live Server extension.
+I'm a Computer Science graduate from Sulu State University, Philippines, passionate about building practical software solutions.
 
-## Add your portrait
-Place your own portrait photo at `assets/profile.jpg`. The hero section will use it automatically. If the image is missing, a simple AJ placeholder appears.
+I develop web applications using Python and Flask and Android applications using C# and .NET MAUI. I also have over 10 years of experience in graphic design.
 
-## Before publishing
-- Verify all project descriptions and add real project repository links.
-- Add a LinkedIn profile link when your account is ready.
-- Add your final CV PDF and link it from the hero section if you want a download button.
-- Replace or add project screenshots when available.
+## 🛠️ Technical Skills
 
-## Publish with Git
-```bash
-git add .
-git commit -m "Build responsive personal portfolio"
-git push
-```
+- **Programming:** Python, C#, PHP, JavaScript
+- **Web:** Flask, HTML, CSS
+- **Mobile:** .NET MAUI, XAML
+- **Database:** MySQL, SQLite
+- **Tools:** Git, GitHub, VS Code
+- **Other:** Graphic Design
+
+## 🚀 Featured Projects
+
+### StarkPOS — Mobile POS Application
+Offline-first Android POS and inventory management system built with .NET MAUI, C#, XAML, and SQLite.
+
+### Motorcycle Fault Detection
+Machine learning-based motorcycle fault detection using sound frequency, STFT, MFCC, and CNN.
+
+### School Library AI Assistant
+A library assistance system developed using Python and Flask.
+
+### Attendance Anomaly Detection
+A system designed to identify unusual attendance patterns in classrooms.
+
+## 🌐 Connect With Me
+
+- **Portfolio:** https://jubailalanour93-lgtm.github.io/developer-portfolio/
+- **GitHub:** https://github.com/jubailalanour93-lgtm
+- **Email:** jubailalan93@gmail.com
+
+---
+
+*Always learning, building, and improving through technology.*
